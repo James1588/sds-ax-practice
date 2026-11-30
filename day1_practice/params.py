@@ -21,7 +21,7 @@ for _ in range(3):
     print(llm_t1.invoke(prompt).content)
 
 # max_tokens: 출력 길이 제한. 너무 작으면 답이 잘립니다
-llm_short = ChatBedrockConverse(model=MODEL, region_name="us-east-1", max_tokens=20)
+llm_short = ChatBedrockConverse(model=MODEL, region_name="us-east-1", max_tokens=200)
 result = llm_short.invoke("LangChain의 장점을 설명해줘.")
 print("--- max_tokens=20 ---")
 print(result.content)
